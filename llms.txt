@@ -1,0 +1,9 @@
+# /Dental Care Orthodontics, Centre for Advanced Dentistry, Clifton, Karachi./
+
+Canonical Origin: https://haseeb-demo.github.io/dental-care-orthodontics-centre-for-advanced-dentistry-clifton-karachi
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dental-care-orthodontics-centre-for-advanced-dentistry-clifton-karachi/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dental-care-orthodontics-centre-for-advanced-dentistry-clifton-karachi/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dental-care-orthodontics-centre-for-advanced-dentistry-clifton-karachi/robots.txt): Crawler rules and permissions.
